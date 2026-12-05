@@ -1,6 +1,6 @@
 {
   "format": "foster-one-focused-preparation-proof-v1",
-  "as_of_utc": "2026-12-05T11:57:42Z",
+  "as_of_utc": "2026-12-05T12:11:06Z",
   "scope": "Source QA and label-free input preparation for the registered corrected8 and focused24. This record contains no outcome of the new head comparison.",
   "registration_sha256": "061a80ff21d48692ed0b09fef5dfc6236886fc5b4d5365dc8630d0bcc98923d6",
   "integrated_cpu_qa": {
@@ -63,5 +63,31 @@
     "archive_sha256": "f851ef1a5d4dccf5c2d7490967c2179f14e13568a38a112fa0e48e6f1b398b1a",
     "terminal_receipt_sha256": "e80f58faed623005c9e358a1f3c92dbc71d5e7caf56901a93ad357fcba32ad07",
     "scope": "Six synthetic restorer checks used invented sources and a Docker test double. The separate integrated release build verified the actual source and image ABI."
+  },
+  "authenticated_operator_restoration": {
+    "initial_check": {
+      "finished_utc": "2026-12-05T12:04:06Z",
+      "synthetic_custody_tests_passed": 8,
+      "build_status": "Failed",
+      "scope": "The smoke harness directed its non-root process to an unwritable working directory. The grouped assertion did not expose the original errno."
+    },
+    "corrected_check": {
+      "started_utc": "2026-12-05T12:09:07Z",
+      "finished_utc": "2026-12-05T12:11:06Z",
+      "build_status": "Succeeded",
+      "platform": "Ubuntu x86_64",
+      "synthetic_custody_tests_passed": 8,
+      "restored_files": 2,
+      "restored_bytes": 22334,
+      "exact_file_sha256_size_and_permissions_verified": true,
+      "directory_mode": "0700",
+      "file_mode": "0600",
+      "runtime_image_sha256": "2d37a1d84faea22d803869a8e6b89967238ca1ba1053705915acc3a9c302b919",
+      "public_loader_changed": false,
+      "source_directory_mode_with_production_bytes": true,
+      "local_docker_socket_transport_measured": false,
+      "terminal_receipt_sha256": "9b2e71011bdf19c855e82e6a318bdd6d0e1ef54d9f3c1ccb51010c9c9331c0c8",
+      "attestation_sha256": "31a1f6afba6c3824c5264389c037a0474138255cb1c82c8a955ff710eac27eb4"
+    }
   }
 }

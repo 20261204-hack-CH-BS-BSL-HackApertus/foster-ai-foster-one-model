@@ -25,7 +25,7 @@ All three arms use weighted extraction of 53/80 on the eight and 1169/1560 on th
 
 ### Restore the measured cloud operator
 
-Two historical cloud modules contain private storage coordinates. An authorized operator can verify or restore their exact bytes from an approved local source directory using `python3 -B restore_cloud_source.py --source "$AUTHORIZED_SOURCE" --output "$NEW_DIRECTORY"`. The working directory must contain both paths. The tool also accepts an already available local container image and socket through `--image` and `--socket`. It verifies the measured immutable image digest and both source file hashes. See `--help` for verify-only operation and the local image command.
+Two historical cloud modules contain private storage coordinates. An authorized operator can verify or restore their exact bytes from an approved local source directory using `python3 -B restore_cloud_source.py --source "$AUTHORIZED_SOURCE" --output "$NEW_DIRECTORY"`. The working directory must contain both paths. The tool also accepts an already available local container image and socket through `--image` and `--socket`. It verifies the measured immutable image digest and both source file hashes. See `--help` for verify-only operation and the local image command. A managed Ubuntu run verified 22,334 bytes from both measured image sources and restored them to a writable private directory. The run checked their SHA-256 digests, sizes and file permissions.
 
 ## Español
 
@@ -40,3 +40,5 @@ La compilación en Ubuntu superó las 30 pruebas sintéticas. Un proceso separad
 [Run a qualified candidate / Ejecutar un candidato que cumpla el criterio](candidate-instructions.md)
 
 Para recuperar los dos módulos históricos privados, use `restore_cloud_source.py` con un directorio local autorizado o una imagen local ya disponible. El programa comprueba el tamaño y la huella de ambos archivos. La opción `--help` incluye las instrucciones.
+
+La prueba en Ubuntu recuperó los 22.334 bytes de los dos archivos históricos y comprobó sus huellas, tamaños y permisos en un directorio privado con acceso de escritura.
