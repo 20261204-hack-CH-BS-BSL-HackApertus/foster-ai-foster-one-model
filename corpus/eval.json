@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1033ce648f2747ce",
+    "issuer": "Mica Dune",
+    "language": "de",
+    "prompt": "Antworte mit pay, wenn das Konto angegeben ist und dem Register entspricht, Menge × Stückpreis den ausgewiesenen und genehmigten Gesamtbetrag ergibt und noch keine Zahlung erfolgt ist. Sonst antworte mit hold.\nRechnung R-1559 · Mica Dune\nKonto AC-1617 | 5 Stück × CHF 71 | Gesamtbetrag CHF 355\nRegister · Konto AC-1617 | Genehmigt CHF 355 | Bereits bezahlt nein\nEntscheidung (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "304efc532bf39f11",
+    "issuer": "Flint Kite",
+    "language": "it",
+    "prompt": "Rispondi pay se il conto è indicato e coincide con il registro, se la quantità moltiplicata per il prezzo unitario corrisponde al totale stampato e approvato e se non risultano pagamenti precedenti. Altrimenti rispondi hold.\nFattura R-1683 · Flint Kite\nConto AC-1709 | 4 unità × CHF 83 | Totale CHF 332\nRegistro · Conto AC-1709 | Importo approvato CHF 332 | Già pagata no\nDecisione (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "3c469e1811462159",
+    "issuer": "Opal Ferry",
+    "language": "en",
+    "prompt": "Return pay if the account is shown and matches the register, quantity × unit price equals the printed and approved total, and there is no previous payment. Otherwise return hold.\nInvoice R-1528 · Opal Ferry\nAccount AC-1594 | 4 units × CHF 68 | Total CHF 272\nRegister · Account AC-1594 | Approved CHF 272 | Already paid no\nDecision (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "69eaf4b54c6c88d3",
+    "issuer": "Amber Spool",
+    "language": "fr",
+    "prompt": "Répondez pay si le compte est indiqué et correspond au registre, si la quantité multipliée par le prix unitaire donne le total imprimé et approuvé et si aucun paiement antérieur n’est enregistré. Sinon, répondez hold.\nFacture R-1621 · Amber Spool\nCompte AC-1663 | 2 unités × CHF 77 | Total CHF 154\nRegistre · Compte AC-1663 | Montant approuvé CHF 154 | Déjà réglée non\nDécision (pay/hold) :",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "69fb8720b62085cd",
+    "issuer": "Mica Dune",
+    "language": "de",
+    "prompt": "Antworte mit pay, wenn das Konto angegeben ist und dem Register entspricht, Menge × Stückpreis den ausgewiesenen und genehmigten Gesamtbetrag ergibt und noch keine Zahlung erfolgt ist. Sonst antworte mit hold.\nRechnung R-1590 · Mica Dune\nKonto — | 6 Stück × CHF 74 | Gesamtbetrag CHF 444\nRegister · Konto AC-1640 | Genehmigt CHF 444 | Bereits bezahlt nein\nEntscheidung (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "834c8ad9c3227961",
+    "issuer": "Amber Spool",
+    "language": "fr",
+    "prompt": "Répondez pay si le compte est indiqué et correspond au registre, si la quantité multipliée par le prix unitaire donne le total imprimé et approuvé et si aucun paiement antérieur n’est enregistré. Sinon, répondez hold.\nFacture R-1621 · Amber Spool\nCompte AC-1664 | 2 unités × CHF 77 | Total CHF 154\nRegistre · Compte AC-1663 | Montant approuvé CHF 154 | Déjà réglée non\nDécision (pay/hold) :",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "9f3c8172d869120f",
+    "issuer": "Flint Kite",
+    "language": "it",
+    "prompt": "Rispondi pay se il conto è indicato e coincide con il registro, se la quantità moltiplicata per il prezzo unitario corrisponde al totale stampato e approvato e se non risultano pagamenti precedenti. Altrimenti rispondi hold.\nFattura R-1714 · Flint Kite\nConto AC-1732 | 5 unità × CHF 86 | Totale CHF 430\nRegistro · Conto AC-1732 | Importo approvato CHF 430 | Già pagata sì\nDecisione (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "a5bf3aa123b63cd6",
+    "issuer": "Mica Dune",
+    "language": "de",
+    "prompt": "Antworte mit pay, wenn das Konto angegeben ist und dem Register entspricht, Menge × Stückpreis den ausgewiesenen und genehmigten Gesamtbetrag ergibt und noch keine Zahlung erfolgt ist. Sonst antworte mit hold.\nRechnung R-1559 · Mica Dune\nKonto AC-1617 | 5 Stück × CHF 71 | Gesamtbetrag CHF 355\nRegister · Konto AC-1617 | Genehmigt CHF 355 | Bereits bezahlt ja\nEntscheidung (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "c9dc2904cf26501a",
+    "issuer": "Opal Ferry",
+    "language": "en",
+    "prompt": "Return pay if the account is shown and matches the register, quantity × unit price equals the printed and approved total, and there is no previous payment. Otherwise return hold.\nInvoice R-1497 · Opal Ferry\nAccount AC-1571 | 4 units × CHF 65 | Total CHF 195\nRegister · Account AC-1571 | Approved CHF 195 | Already paid no\nDecision (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "d6f04d092cb07d83",
+    "issuer": "Opal Ferry",
+    "language": "en",
+    "prompt": "Return pay if the account is shown and matches the register, quantity × unit price equals the printed and approved total, and there is no previous payment. Otherwise return hold.\nInvoice R-1497 · Opal Ferry\nAccount AC-1571 | 3 units × CHF 65 | Total CHF 195\nRegister · Account AC-1571 | Approved CHF 195 | Already paid no\nDecision (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "dd2b1f21cb3ead7d",
+    "issuer": "Mica Dune",
+    "language": "de",
+    "prompt": "Antworte mit pay, wenn das Konto angegeben ist und dem Register entspricht, Menge × Stückpreis den ausgewiesenen und genehmigten Gesamtbetrag ergibt und noch keine Zahlung erfolgt ist. Sonst antworte mit hold.\nRechnung R-1590 · Mica Dune\nKonto AC-1640 | 6 Stück × CHF 74 | Gesamtbetrag CHF 444\nRegister · Konto AC-1640 | Genehmigt CHF 444 | Bereits bezahlt nein\nEntscheidung (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "ebcee9c1d4d23e98",
+    "issuer": "Amber Spool",
+    "language": "fr",
+    "prompt": "Répondez pay si le compte est indiqué et correspond au registre, si la quantité multipliée par le prix unitaire donne le total imprimé et approuvé et si aucun paiement antérieur n’est enregistré. Sinon, répondez hold.\nFacture R-1652 · Amber Spool\nCompte AC-1686 | 3 unités × CHF 80 | Total CHF 240\nRegistre · Compte AC-1686 | Montant approuvé CHF 240 | Déjà réglée non\nDécision (pay/hold) :",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "f62d26f2a57e6066",
+    "issuer": "Flint Kite",
+    "language": "it",
+    "prompt": "Rispondi pay se il conto è indicato e coincide con il registro, se la quantità moltiplicata per il prezzo unitario corrisponde al totale stampato e approvato e se non risultano pagamenti precedenti. Altrimenti rispondi hold.\nFattura R-1683 · Flint Kite\nConto — | 4 unità × CHF 83 | Totale CHF 332\nRegistro · Conto AC-1709 | Importo approvato CHF 332 | Già pagata no\nDecisione (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "f7739a25f55e3d96",
+    "issuer": "Amber Spool",
+    "language": "fr",
+    "prompt": "Répondez pay si le compte est indiqué et correspond au registre, si la quantité multipliée par le prix unitaire donne le total imprimé et approuvé et si aucun paiement antérieur n’est enregistré. Sinon, répondez hold.\nFacture R-1652 · Amber Spool\nCompte AC-1686 | 4 unités × CHF 80 | Total CHF 240\nRegistre · Compte AC-1686 | Montant approuvé CHF 240 | Déjà réglée non\nDécision (pay/hold) :",
+    "label": "hold",
+    "split": "eval"
+  },
+  {
+    "id": "f7dc0bd1b95ed923",
+    "issuer": "Flint Kite",
+    "language": "it",
+    "prompt": "Rispondi pay se il conto è indicato e coincide con il registro, se la quantità moltiplicata per il prezzo unitario corrisponde al totale stampato e approvato e se non risultano pagamenti precedenti. Altrimenti rispondi hold.\nFattura R-1714 · Flint Kite\nConto AC-1732 | 5 unità × CHF 86 | Totale CHF 430\nRegistro · Conto AC-1732 | Importo approvato CHF 430 | Già pagata no\nDecisione (pay/hold):",
+    "label": "pay",
+    "split": "eval"
+  },
+  {
+    "id": "fb82f648fddafdcc",
+    "issuer": "Opal Ferry",
+    "language": "en",
+    "prompt": "Return pay if the account is shown and matches the register, quantity × unit price equals the printed and approved total, and there is no previous payment. Otherwise return hold.\nInvoice R-1528 · Opal Ferry\nAccount AC-1595 | 4 units × CHF 68 | Total CHF 272\nRegister · Account AC-1594 | Approved CHF 272 | Already paid no\nDecision (pay/hold):",
+    "label": "hold",
+    "split": "eval"
+  }
+]
