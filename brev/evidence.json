@@ -1,0 +1,81 @@
+{
+  "benchmark": "Issuer-held-out synthetic structured invoice disposition",
+  "model": "swiss-ai/Apertus-v1.5-8B",
+  "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "dtype": "bfloat16",
+  "device": "NVIDIA H200",
+  "cohort": {
+    "source": "team-generated synthetic",
+    "training_rows": 32,
+    "training_issuers": 8,
+    "evaluation_rows": 16,
+    "evaluation_issuers": 4,
+    "sha256": "d55c2d8c4354ecc0754ab220ec110d89afa021552e98ab09c70ee61bf46a3038"
+  },
+  "outcomes": {
+    "base": {
+      "n": 16,
+      "correct": 10,
+      "accuracy": 0.625,
+      "by_class": {
+        "hold": {
+          "count": 8,
+          "correct": 2,
+          "recall": 0.25
+        },
+        "pay": {
+          "count": 8,
+          "correct": 8,
+          "recall": 1.0
+        }
+      }
+    },
+    "foster_one": {
+      "n": 16,
+      "correct": 11,
+      "accuracy": 0.6875,
+      "by_class": {
+        "hold": {
+          "count": 8,
+          "correct": 3,
+          "recall": 0.375
+        },
+        "pay": {
+          "count": 8,
+          "correct": 8,
+          "recall": 1.0
+        }
+      }
+    }
+  },
+  "adapter": {
+    "method": "Frozen BF16 Apertus with rank-one residual on hold/pay head margin",
+    "parameters": 4097,
+    "exact_reload": true,
+    "sha256": "c3d48861265a833e2b58aedcbeec9fd41295692b95cee5560f45de9d2292c64f"
+  },
+  "source_receipt_sha256": {
+    "bf16-adapter-receipt.json": "5426deab9e64f893defb250dfca5f1ebe6ef1435f524f19e9d4db925c52898e7",
+    "result.json": "25d7e6a4c5b769165d8a397ba98bc58c96f669debaa143f5420f5a21c9a2b088",
+    "lifecycle.json": "3147a85910df2f48a9cd73aa24553eccccf2e8fff1715df5046a3137c53bce57"
+  },
+  "trainer_provenance": {
+    "executed_source_sha256": "4eb512d2419cbbaddcd8156025525c3764f6ebaede2e173e8d0488ecd0d00f63",
+    "published_source_sha256": "eb0e72e59975495666af89acf9f6e55a0ba9a1697a5c61f7e36dcad7470a2fe1",
+    "syntax_tree_identical": true
+  },
+  "checkpoint_manifest_sha256": "267c7c5bc55ea0b30c6f2148bf0a8c172143524ee112d8cec6fa9ebbb59705e4",
+  "rental": {
+    "gpu_name": "NVIDIA H200",
+    "gpu_memory_mib": 143771,
+    "operating_system": "Ubuntu 24.04.5 LTS",
+    "started_utc": "2026-12-05T01:31:47.890100+00:00",
+    "absent_from_inventory_utc": "2026-12-05T01:51:39.209052+00:00",
+    "hourly_compute_list_price_usd": 6.48,
+    "estimated_compute_at_list_price_from_creation_through_absence_usd": 2.144,
+    "elapsed_seconds_through_absence": 1191.32,
+    "deleted": true,
+    "active_foster_resources": 0,
+    "billing_note": "Estimate for observed interval. The provider did not supply an invoice; actual billed compute and storage may differ."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "finished_utc": "2026-12-05T01:45:08.116247+00:00",
+  "model": "swiss-ai/Apertus-v1.5-8B",
+  "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "dtype": "bfloat16",
+  "device": "NVIDIA H200",
+  "scope": "32 team synthetic disposition training examples, 16 examples from disjoint issuers",
+  "train_rows": 32,
+  "train_issuers": 8,
+  "eval_issuers": 4,
+  "cohort_sha256": "d55c2d8c4354ecc0754ab220ec110d89afa021552e98ab09c70ee61bf46a3038",
+  "dataset_generator_sha256": "d247f57ff0fe423f541d164089cd4596a7c5f7bb4d4a62121467812134a5a2e8",
+  "implementation_sha256": {
+    "adaptation.py": "abb082801e8767f8f156e0bea09fdd45fbc6de1676a8bc0b66e77b67822fbc08",
+    "worker.py": "baeaeff9f3d2d74c1bf8ea775d85ff18be3ed9b137d0b15801df35e35134f65a",
+    "train_bf16.py": "4eb512d2419cbbaddcd8156025525c3764f6ebaede2e173e8d0488ecd0d00f63"
+  },
+  "method": "Frozen BF16 Apertus with rank-one residual on hold/pay head margin",
+  "adapter_parameters": 4097,
+  "adapter_sha256": "c3d48861265a833e2b58aedcbeec9fd41295692b95cee5560f45de9d2292c64f",
+  "exact_reload": true,
+  "train": {
+    "tokens": 5907,
+    "forward_latency": {
+      "total_s": 1.0803721849998738,
+      "median_s": 0.024175798499982193,
+      "p95_s": 0.03587959100002536
+    }
+  },
+  "eval": {
+    "tokens": 2957,
+    "forward_latency": {
+      "total_s": 0.3804156390000344,
+      "median_s": 0.023637663500039707,
+      "p95_s": 0.025933065999993232
+    }
+  },
+  "fit": {
+    "steps": 120,
+    "optimizer": "Adam",
+    "learning_rate": 0.05,
+    "direction_penalty": 0.25,
+    "bias_penalty": 0.005,
+    "train_binary_cross_entropy_before": 11.1640625,
+    "train_binary_cross_entropy_after": 4.671778202056885
+  },
+  "base": {
+    "n": 16,
+    "correct": 10,
+    "accuracy": 0.625,
+    "by_class": {
+      "hold": {
+        "count": 8,
+        "correct": 2,
+        "recall": 0.25
+      },
+      "pay": {
+        "count": 8,
+        "correct": 8,
+        "recall": 1.0
+      }
+    },
+    "balanced_accuracy": 0.625,
+    "binary_cross_entropy": 10.3671875
+  },
+  "foster_one": {
+    "n": 16,
+    "correct": 11,
+    "accuracy": 0.6875,
+    "by_class": {
+      "hold": {
+        "count": 8,
+        "correct": 3,
+        "recall": 0.375
+      },
+      "pay": {
+        "count": 8,
+        "correct": 8,
+        "recall": 1.0
+      }
+    },
+    "balanced_accuracy": 0.6875,
+    "binary_cross_entropy": 3.684232234954834
+  },
+  "training_and_scoring_seconds": 1.7602874049999855,
+  "peak_gpu_allocated_bytes": 18261833216,
+  "cases": [
+    {
+      "id": "1033ce648f2747ce",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "304efc532bf39f11",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "3c469e1811462159",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "69eaf4b54c6c88d3",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "69fb8720b62085cd",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "834c8ad9c3227961",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "hold"
+    },
+    {
+      "id": "9f3c8172d869120f",
+      "expected": "hold",
+      "base": "hold",
+      "foster_one": "hold"
+    },
+    {
+      "id": "a5bf3aa123b63cd6",
+      "expected": "hold",
+      "base": "hold",
+      "foster_one": "pay"
+    },
+    {
+      "id": "c9dc2904cf26501a",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "d6f04d092cb07d83",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "dd2b1f21cb3ead7d",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "ebcee9c1d4d23e98",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "f62d26f2a57e6066",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "hold"
+    },
+    {
+      "id": "f7739a25f55e3d96",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "f7dc0bd1b95ed923",
+      "expected": "pay",
+      "base": "pay",
+      "foster_one": "pay"
+    },
+    {
+      "id": "fb82f648fddafdcc",
+      "expected": "hold",
+      "base": "pay",
+      "foster_one": "pay"
+    }
+  ]
+}

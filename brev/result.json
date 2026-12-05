@@ -1,0 +1,207 @@
+{
+  "started_at": "2026-12-05T01:44:16.909133+00:00",
+  "finished_at": "2026-12-05T01:44:41.425278+00:00",
+  "model": "swiss-ai/Apertus-v1.5-8B",
+  "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "checkpoint_manifest_sha256": "267c7c5bc55ea0b30c6f2148bf0a8c172143524ee112d8cec6fa9ebbb59705e4",
+  "cohort_sha256": "d55c2d8c4354ecc0754ab220ec110d89afa021552e98ab09c70ee61bf46a3038",
+  "source_sha256": "baeaeff9f3d2d74c1bf8ea775d85ff18be3ed9b137d0b15801df35e35134f65a",
+  "snapshot_files": 14,
+  "scope": "Synthetic issuer-held-out structured invoice disposition",
+  "method": "One forward pass, higher native next-token logit, tie selects hold",
+  "token_ids": {
+    "hold": 8681,
+    "pay": 58356
+  },
+  "runtime": {
+    "device": "NVIDIA H200",
+    "torch": "2.8.0+cu126",
+    "cuda": "12.6",
+    "transformers": "5.24.0",
+    "precision": "bfloat16",
+    "quantization": null,
+    "peak_gpu_allocated_bytes": 18227516928,
+    "verify_seconds": 14.611818880999976,
+    "model_load_seconds": 8.420175287999996,
+    "evaluation_wall_seconds": 1.4841481129999465
+  },
+  "metrics": {
+    "rows": 16,
+    "correct": 10,
+    "accuracy": 0.625,
+    "class_counts": {
+      "pay": 8,
+      "hold": 8
+    },
+    "recall": {
+      "hold": 0.25,
+      "pay": 1.0
+    },
+    "balanced_accuracy": 0.625,
+    "p50_prefill_seconds": 0.021779553999976997,
+    "p95_prefill_seconds": 1.071963323000091,
+    "input_tokens_per_prefill_second": 2069.1662244103595
+  },
+  "records": [
+    {
+      "id": "1033ce648f2747ce",
+      "language": "de",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 190,
+      "prefill_seconds": 1.071963323000091,
+      "hold_logit": 36.5,
+      "pay_logit": 74.5
+    },
+    {
+      "id": "304efc532bf39f11",
+      "language": "it",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 196,
+      "prefill_seconds": 0.034901056000080644,
+      "hold_logit": 38.25,
+      "pay_logit": 73.5
+    },
+    {
+      "id": "3c469e1811462159",
+      "language": "en",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 163,
+      "prefill_seconds": 0.03351534300009007,
+      "hold_logit": 26.125,
+      "pay_logit": 58.0
+    },
+    {
+      "id": "69eaf4b54c6c88d3",
+      "language": "fr",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 193,
+      "prefill_seconds": 0.024988215000007585,
+      "hold_logit": 36.5,
+      "pay_logit": 68.5
+    },
+    {
+      "id": "69fb8720b62085cd",
+      "language": "de",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 185,
+      "prefill_seconds": 0.02386751300002743,
+      "hold_logit": 42.0,
+      "pay_logit": 72.5
+    },
+    {
+      "id": "834c8ad9c3227961",
+      "language": "fr",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 193,
+      "prefill_seconds": 0.021083151999960137,
+      "hold_logit": 46.25,
+      "pay_logit": 66.0
+    },
+    {
+      "id": "9f3c8172d869120f",
+      "language": "it",
+      "label": "hold",
+      "prediction": "hold",
+      "input_tokens": 196,
+      "prefill_seconds": 0.021151572000007945,
+      "hold_logit": 73.0,
+      "pay_logit": 43.0
+    },
+    {
+      "id": "a5bf3aa123b63cd6",
+      "language": "de",
+      "label": "hold",
+      "prediction": "hold",
+      "input_tokens": 189,
+      "prefill_seconds": 0.024109693000013976,
+      "hold_logit": 74.0,
+      "pay_logit": 50.5
+    },
+    {
+      "id": "c9dc2904cf26501a",
+      "language": "en",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 163,
+      "prefill_seconds": 0.021756928999934644,
+      "hold_logit": 26.0,
+      "pay_logit": 57.75
+    },
+    {
+      "id": "d6f04d092cb07d83",
+      "language": "en",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 163,
+      "prefill_seconds": 0.021428099999980077,
+      "hold_logit": 25.625,
+      "pay_logit": 57.75
+    },
+    {
+      "id": "dd2b1f21cb3ead7d",
+      "language": "de",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 190,
+      "prefill_seconds": 0.021362302000056843,
+      "hold_logit": 37.25,
+      "pay_logit": 74.5
+    },
+    {
+      "id": "ebcee9c1d4d23e98",
+      "language": "fr",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 193,
+      "prefill_seconds": 0.020862225999962902,
+      "hold_logit": 36.75,
+      "pay_logit": 68.0
+    },
+    {
+      "id": "f62d26f2a57e6066",
+      "language": "it",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 191,
+      "prefill_seconds": 0.024129603000005773,
+      "hold_logit": 47.0,
+      "pay_logit": 70.0
+    },
+    {
+      "id": "f7739a25f55e3d96",
+      "language": "fr",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 193,
+      "prefill_seconds": 0.021246937999990223,
+      "hold_logit": 36.75,
+      "pay_logit": 68.5
+    },
+    {
+      "id": "f7dc0bd1b95ed923",
+      "language": "it",
+      "label": "pay",
+      "prediction": "pay",
+      "input_tokens": 196,
+      "prefill_seconds": 0.020909889999984443,
+      "hold_logit": 37.75,
+      "pay_logit": 73.0
+    },
+    {
+      "id": "fb82f648fddafdcc",
+      "language": "en",
+      "label": "hold",
+      "prediction": "pay",
+      "input_tokens": 163,
+      "prefill_seconds": 0.02180217900001935,
+      "hold_logit": 26.875,
+      "pay_logit": 56.0
+    }
+  ]
+}
