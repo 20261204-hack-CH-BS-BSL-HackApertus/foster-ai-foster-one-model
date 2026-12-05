@@ -1,6 +1,6 @@
 {
   "format": "foster-one-focused-preparation-proof-v1",
-  "as_of_utc": "2026-12-05T11:01:30Z",
+  "as_of_utc": "2026-12-05T11:57:42Z",
   "scope": "Source QA and label-free input preparation for the registered corrected8 and focused24. This record contains no outcome of the new head comparison.",
   "registration_sha256": "061a80ff21d48692ed0b09fef5dfc6236886fc5b4d5365dc8630d0bcc98923d6",
   "integrated_cpu_qa": {
@@ -48,5 +48,20 @@
     "score.py": "871fbd47a243f722b5bd576b6c74fe02cc8e3357afe63aaeeb5db76236b3b7bf",
     "test_native.py": "699c0d1a4ae3c67817c7deb5d254de207e1781c2437b91c4e2c1771dda46bd7c",
     "test_score.py": "1d42cb87ec1e595b012bba5852c3d147e7ec92b7ad1878b945080901cda8b62c"
+  },
+  "separate_source_restoration_qa": {
+    "terminal_utc": "2026-12-05T11:57:42Z",
+    "platform": "Ubuntu x86_64",
+    "source_restoration_tests": 6,
+    "one_shot_issuer_tests": 10,
+    "passed": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "source_sha256": "b378acf64ccfb47b123b808e63592b606e38b56bd47c048e2b58081b1f52e21e",
+    "test_sha256": "50cb682f43ee058d543ce69406481ceb6be8d7d1eb809150034efcb3eca53b39",
+    "archive_sha256": "f851ef1a5d4dccf5c2d7490967c2179f14e13568a38a112fa0e48e6f1b398b1a",
+    "terminal_receipt_sha256": "e80f58faed623005c9e358a1f3c92dbc71d5e7caf56901a93ad357fcba32ad07",
+    "scope": "Six synthetic restorer checks used invented sources and a Docker test double. The separate integrated release build verified the actual source and image ABI."
   }
 }

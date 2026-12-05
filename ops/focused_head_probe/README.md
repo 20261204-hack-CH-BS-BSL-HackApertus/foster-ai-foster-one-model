@@ -23,6 +23,10 @@ The managed Ubuntu build passed all 30 synthetic tests. A separate private CPU j
 
 All three arms use weighted extraction of 53/80 on the eight and 1169/1560 on the 24. The gate in the registration applies to the 24 suppliers and reports payment errors for review. This is an exploratory competition comparison using previously observed data. Operational payment release requires separate authorization and evidence. The synthetic tests use standard-library Python and run with `python3 -B -m unittest discover -s . -p 'test_*.py'`.
 
+### Restore the measured cloud operator
+
+Two historical cloud modules contain private storage coordinates. An authorized operator can verify or restore their exact bytes from an approved local source directory using `python3 -B restore_cloud_source.py --source "$AUTHORIZED_SOURCE" --output "$NEW_DIRECTORY"`. The working directory must contain both paths. The tool also accepts an already available local container image and socket through `--image` and `--socket`. It verifies the measured immutable image digest and both source file hashes. See `--help` for verify-only operation and the local image command.
+
 ## Español
 
 Esta prueba compara la decisión del modelo Apertus congelado, el adaptador Foster-One publicado y la decisión de retener todas las facturas. Los ocho controles corregidos y las 24 facturas de proveedores ya se habían examinado. La prueba conserva por separado los resultados de ambos grupos. Para cada texto de entrada distinto, una pasada del modelo calcula la decisión base y la del adaptador a partir de los mismos campos impresos y seis comprobaciones del registro en la fecha de la factura. [Diseño y huellas de los archivos](registration.json)
@@ -34,3 +38,5 @@ El segundo comando genera un informe agregado en CPU. La extracción ponderada e
 La compilación en Ubuntu superó las 30 pruebas sintéticas. Un proceso separado en CPU preparó los 32 casos y comprobó sus datos registrales antes de generar las nuevas predicciones. [Comprobante de preparación](preparation-proof.json)
 
 [Run a qualified candidate / Ejecutar un candidato que cumpla el criterio](candidate-instructions.md)
+
+Para recuperar los dos módulos históricos privados, use `restore_cloud_source.py` con un directorio local autorizado o una imagen local ya disponible. El programa comprueba el tamaño y la huella de ambos archivos. La opción `--help` incluye las instrucciones.
