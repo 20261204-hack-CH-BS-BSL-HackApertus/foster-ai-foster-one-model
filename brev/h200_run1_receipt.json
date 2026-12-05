@@ -1,0 +1,55 @@
+{
+  "run_id": "brev-h200-run1-20261205",
+  "organization": "winsortf",
+  "device": "NVIDIA H200 SXM5",
+  "vram_total_gb": 139.8,
+  "vram_peak_allocated_gb": 60.99,
+  "dtype": "bfloat16",
+  "tf32_enabled": true,
+  "backbone_model": "swiss-ai/Apertus-v1.5-8B",
+  "backbone_revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "reader_lora_v1": {
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "adapted_linear_layers": 192,
+    "trainable_params": 79691776,
+    "train_examples": 160,
+    "val_examples": 44,
+    "initial_val_loss": 0.25318,
+    "best_val_loss": 0.03409,
+    "epochs": 1,
+    "elapsed_s": 135.72,
+    "adapter_safetensors_sha256": "14155c7044a50d5af5c60f8912effd06334cba2ef8744cc4f97c0b2143602780"
+  },
+  "auditor_lora_v1": {
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "adapted_linear_layers": 192,
+    "trainable_params": 39845888,
+    "train_examples": 337,
+    "val_examples": 81,
+    "initial_val_loss": 0.6636,
+    "best_val_loss": 0.01314,
+    "epochs": 1,
+    "elapsed_s": 122.96,
+    "adapter_safetensors_sha256": "ca70254ac45b859ecf0931205dca5c8c917343dc3193c0231c9094adf2e8f864"
+  },
+  "calibrated_head_v1": {
+    "architecture": "BilinearNoulPointerHead",
+    "d_model": 4096,
+    "n_controls": 14,
+    "rank": 32,
+    "oof_accuracy": 0.94654,
+    "optimal_threshold": 0.27,
+    "decision_head_safetensors_sha256": "07836795fee20408d20dbf0703c54869e5f4a988d9d3b9f6e3b9d1fdea6a3212",
+    "calibration_json_sha256": "d1f62a1077165df901d46fb2ea02b88fc51b89d24dd64116702ae16f56e6d124"
+  }
+}

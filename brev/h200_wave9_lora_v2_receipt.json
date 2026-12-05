@@ -1,0 +1,83 @@
+{
+  "run_id": "brev-h200-run2-lora-v2-20261205",
+  "organization": "winsortf",
+  "device": "NVIDIA H200 SXM5",
+  "vram_total_gb": 139.8,
+  "dtype": "bfloat16",
+  "tf32_enabled": true,
+  "backbone_model": "swiss-ai/Apertus-v1.5-8B",
+  "backbone_revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "reader_lora_v2": {
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "adapted_linear_layers": 192,
+    "trainable_params": 79691776,
+    "train_examples": 331,
+    "val_examples": 40,
+    "initial_val_loss": 0.23381,
+    "best_val_loss": 0.00114,
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.06128,
+        "val_loss": 0.00529
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.00899,
+        "val_loss": 0.00333
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.00555,
+        "val_loss": 0.00129
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.00431,
+        "val_loss": 0.00114
+      }
+    ],
+    "elapsed_s": 946.64,
+    "oof_val40_extraction_score": 0.99719,
+    "oof_val40_classification_score": 1.0,
+    "oof_val40_leaderboard_score": 0.99719,
+    "adapter_safetensors_sha256": "cc8d337c9f98526c2d2cba728b3e2d2ebd4afe82fb40cbe3f0ba2389d433e55a"
+  },
+  "auditor_lora_v2": {
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "adapted_linear_layers": 192,
+    "trainable_params": 39845888,
+    "train_examples": 473,
+    "val_examples": 40,
+    "initial_val_loss": 0.61624,
+    "best_val_loss": 0.00739,
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.06614,
+        "val_loss": 0.00739
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.00813,
+        "val_loss": 0.00786
+      }
+    ],
+    "elapsed_s": 312.89,
+    "adapter_safetensors_sha256": "8790c66a8da3aceaf083b03d6d4df6f2ba0506658356f6559682f34e6810dac4"
+  },
+  "calibrated_head_v2": {
+    "architecture": "BilinearNoulPointerHead",
+    "decision_head_safetensors_sha256": "ace5bd8a0d6b1dc1c0ba0f386dc25bd477c6856c55b6f51a12d2ef3018a51b7e"
+  }
+}
