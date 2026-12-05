@@ -1,0 +1,73 @@
+{
+  "format": "foster-one-focused-registration-v1",
+  "registered_utc": "2026-12-05T10:05:51+00:00",
+  "design": "Previously opened cohorts, fixed descriptive comparison. Neither cohort was reserved prospectively for this head. No subsequent gold or leaderboard outcome informs the comparison.",
+  "cohorts": {
+    "corrected8": {
+      "n": 8,
+      "pay": 4,
+      "not_pay": 4,
+      "weighted_extraction_fraction": [
+        53,
+        80
+      ],
+      "paired_control_seal_sha256": "0268be50bcc2117c9a80b7091d4a325fd3d3c33ece47b5529fd048e603a00576",
+      "prior_exposure": "Same exploratory invoices as original8. Four invoices previously appeared in historical validation, two additional suppliers were represented in fitting. Earlier study used original extractions."
+    },
+    "focused24": {
+      "n": 24,
+      "unique_suppliers": 24,
+      "pay": 3,
+      "not_pay": 21,
+      "weighted_extraction_fraction": [
+        1169,
+        1560
+      ],
+      "focused_predictions_sha256": "8cc7af012e437a8d0eb8a3b139b890f6c9a4abd18c50343ecc9f59c1030d3237",
+      "panel_seal_sha256": "92e0032b140bfd18c1f1feee74c7b0c843a6c335c7a3971646c7c367a8bd3b51",
+      "previous_use": "Opened after prospective extraction comparison. Both arms held 24. This decision comparison is exploratory."
+    }
+  },
+  "model": {
+    "repository": "swiss-ai/Apertus-v1.5-8B",
+    "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+    "adapter_repository": "winsortf/foster-one",
+    "adapter_repository_revision": "1f28be7efe9697707d856f32a9e059b1c0295251",
+    "adapter_sha256": "4f0034171203ac9eee497b414473ac1ae2af77d9fb94eb4a50713474e918601f",
+    "adapter_spec_sha256": "d89f89278fda3ac31eaf2433973ce38a55cd1fac476508a33cc1fb4b809f6612",
+    "historical_compare_source_sha256": "58940b6e7d3e0be1e9e3045c08ec00be2f5bb18524b2665518ae4b091b63b55f",
+    "adaptation_source_sha256": "abb082801e8767f8f156e0bea09fdd45fbc6de1676a8bc0b66e77b67822fbc08",
+    "precision": "T4 NF4 double, FP32 compute",
+    "native_features": "Last input to LM head at final prompt token, 4096 elements, pay minus hold single-token logit margin. Chat template with a user turn, generation prompt, and thinking disabled."
+  },
+  "paired_forecast": {
+    "input": "Frozen printed extraction and its six as-of ledger flags, stable canonical UTF-8 JSON and original training instruction. Exact duplicate prompts may share one verified genuine forward within the new run.",
+    "arms": [
+      "always_hold",
+      "same_forward_base",
+      "same_forward_unchanged_adapter"
+    ],
+    "base_decision": "Approve only when original pay-minus-hold logit margin is greater than zero.",
+    "adapter_decision": "Approve only when base margin plus dot product of the final state and the frozen 4096-element direction plus its bias is greater than zero.",
+    "selection": "All 32 registered records. No tuning, threshold search, subgroup filtering, or default predictions. Incomplete coverage or different runtime precision prevents scoring."
+  },
+  "evaluation": {
+    "forecast_then_score": "Freeze complete predictions with a source-bound SHA before independent custody can open the named labels. Verify case-to-cohort assignment and published class counts. Report confusion matrix, class recalls, balanced accuracy and exact competition product separately for each cohort.",
+    "organizer_scorer_revision": "78fedf6778571e2060b3d35bcb26f5ce3eb8d0e4",
+    "scoring": "Use fixed official extraction fraction for each arm and cohort. Balanced accuracy is half the sum of payable and hold recalls.",
+    "exploratory_tournament_criterion": {
+      "cohort": "focused24",
+      "arm": "same_forward_unchanged_adapter",
+      "comparison": "always_hold",
+      "min_correct_approvals": 2,
+      "minimum_product_gain_fraction": [
+        1,
+        40
+      ],
+      "every_single_supplier_removal": "Balanced accuracy gain must remain strictly positive against always_hold when each single supplier is omitted in turn.",
+      "false_approvals": "Report counts and operating suitability separately, including false approvals, false holds and every strict evidence veto or manual review distinction. This diagnostic forecasts synthetic competition labels and does not authorize a real payment."
+    },
+    "corrected8_role": "Descriptive secondary result. No combining denominators or substitute promotion gate."
+  },
+  "resource": "A single T4 run can be offered to the sole dispatcher after positive managed-Ubuntu QA and private input binding. Competition focused200 and 37 recovery have priority. No GPU scheduling by this protocol."
+}

@@ -1,0 +1,52 @@
+{
+  "format": "foster-one-focused-preparation-proof-v1",
+  "as_of_utc": "2026-12-05T11:01:30Z",
+  "scope": "Source QA and label-free input preparation for the registered corrected8 and focused24. This record contains no outcome of the new head comparison.",
+  "registration_sha256": "061a80ff21d48692ed0b09fef5dfc6236886fc5b4d5365dc8630d0bcc98923d6",
+  "integrated_cpu_qa": {
+    "platform": "Ubuntu x86_64",
+    "tested": 30,
+    "passed": 30,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "terminal_utc": "2026-12-05T10:58:29Z",
+    "tests_by_source": {
+      "native": 9,
+      "score": 8,
+      "private_source_bridge": 5,
+      "three_phase_cloud_entry": 8
+    },
+    "allowlisted_context_sha256": "a07bbfb281ef5124f2bd8331cf84260d068ec55caca9d5e0ea00eeedd21c5851",
+    "runtime_image_sha256": "2d37a1d84faea22d803869a8e6b89967238ca1ba1053705915acc3a9c302b919",
+    "terminal_receipt_sha256": "18ffd5af03c42ddacc549f3721459e50543d28007b6c3dead8f952e6eaf17fd4",
+    "typed_transcript_sha256": "9d5ee1a315f061378355d7e3101338cb33434f421e6dd3f6fcd51d4c25457927"
+  },
+  "private_cpu_preparation": {
+    "started_utc": "2026-12-05T10:59:46Z",
+    "finished_utc": "2026-12-05T11:01:30Z",
+    "status": "Succeeded",
+    "corrected8": 8,
+    "focused24": 24,
+    "matching_historical_six_flag_lookups": 32,
+    "native_forward_calls": 0,
+    "label_reads": 0,
+    "input_sha256": "a2fda07a3f18f436c2e7b73cb80b3a708eae5dcc50322c199de0fb1c2480c18d",
+    "cohort_roster_sha256": "e33af1fae7324b8bc877d56c2e8a8bbc6192fa5b5ff2e7e21e94edc77d28181c",
+    "readback_record_bytes": 266,
+    "readback_record_sha256": "15b9d5733a51e19aafe9d12fc863fd36664fc5e3e7f475d598de28f78a542ef2",
+    "verified_receipt_sha256": "520aa66adf7517b8fd9e7d61f8d623bdfba97f0e0811e8f2d1fd0b3727825584"
+  },
+  "bounded_native_template": {
+    "sha256": "7b5475fe6605a932db6129280631a7870de0da3adc05beae5178ebf8486a2ad9",
+    "max_seconds": 480,
+    "max_retries": 0,
+    "gpus": 1
+  },
+  "source_sha256": {
+    "native.py": "2282001cd49915805e0da8a74b819df095f0364886b840616fe2ffb29d03d557",
+    "score.py": "871fbd47a243f722b5bd576b6c74fe02cc8e3357afe63aaeeb5db76236b3b7bf",
+    "test_native.py": "699c0d1a4ae3c67817c7deb5d254de207e1781c2437b91c4e2c1771dda46bd7c",
+    "test_score.py": "1d42cb87ec1e595b012bba5852c3d147e7ec92b7ad1878b945080901cda8b62c"
+  }
+}
