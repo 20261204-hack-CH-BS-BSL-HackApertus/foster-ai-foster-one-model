@@ -34,6 +34,6 @@ For development on a Linux NVIDIA T4 host with Azure managed identity, configure
 docker compose --profile azure-gpu run --rm --build worker
 ```
 
-The GPU job emits the adapter weights, metadata and receipts to Azure Blob Storage. The CPU corpus test exercises neither the 8B model nor the trained heads. / El proceso GPU guarda los pesos, los metadatos y los comprobantes en Azure Blob Storage. Las pruebas de CPU del corpus solo comprueban los datos ficticios. [GPU release / Ejecución GPU](evidence/organizer-t4/release.json) · [Adapter package / Paquete de adaptadores](hub/README.md)
+The GPU job emits the adapter weights, metadata and receipts to Azure Blob Storage. The CPU corpus test exercises neither the 8B model nor the trained heads. / El proceso GPU guarda los pesos, los metadatos y los comprobantes en Azure Blob Storage. Las pruebas de CPU del corpus solo comprueban los datos ficticios. [GPU release / Ejecución GPU](evidence/organizer-t4/release.json) · [Adapter package / Paquete de adaptadores](hub/README.md) · [Model card & benchmarks / Ficha del modelo y evaluaciones](hub/model-card.md)
 
 The focused-evidence diagnostic compares the released T4 head and its frozen base on two previously evaluated invoice cohorts. El diagnóstico con campos corregidos compara el adaptador publicado para T4 y su modelo base en dos grupos de facturas evaluados anteriormente. [Run the comparison / Ejecutar la comparación](ops/focused_head_probe/README.md)
