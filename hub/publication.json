@@ -1,0 +1,59 @@
+{
+  "provider": "Hugging Face",
+  "repository": "winsortf/foster-one",
+  "repository_type": "model",
+  "private": true,
+  "url": "https://huggingface.co/winsortf/foster-one",
+  "revision": "1f28be7efe9697707d856f32a9e059b1c0295251",
+  "verified_at": "2026-12-05T07:24:24+00:00",
+  "authenticated_metadata_http": 200,
+  "anonymous_metadata_http": 401,
+  "anonymous_adapter_http": 401,
+  "release_files": 10,
+  "release_bytes": 69436,
+  "provider_managed_files": [
+    ".gitattributes"
+  ],
+  "files": {
+    "README.md": {
+      "bytes": 7852,
+      "sha256": "c26603d94f4ba3aa4324bc2855abd7676214b6cb682e7ee4b6e2da1f23f914c8"
+    },
+    "SHA256SUMS": {
+      "bytes": 759,
+      "sha256": "e1ae6a0545296eb404d61edbea65884f40cc8bb7c9659c41dd8b6b85744bd5f6"
+    },
+    "adaptation.py": {
+      "bytes": 5138,
+      "sha256": "abb082801e8767f8f156e0bea09fdd45fbc6de1676a8bc0b66e77b67822fbc08"
+    },
+    "adapters/h200-bf16.safetensors": {
+      "bytes": 16524,
+      "sha256": "c3d48861265a833e2b58aedcbeec9fd41295692b95cee5560f45de9d2292c64f"
+    },
+    "adapters/t4-nf4.safetensors": {
+      "bytes": 16524,
+      "sha256": "4f0034171203ac9eee497b414473ac1ae2af77d9fb94eb4a50713474e918601f"
+    },
+    "base-manifest.json": {
+      "bytes": 2259,
+      "sha256": "267c7c5bc55ea0b30c6f2148bf0a8c172143524ee112d8cec6fa9ebbb59705e4"
+    },
+    "bf16_runtime.py": {
+      "bytes": 7559,
+      "sha256": "baeaeff9f3d2d74c1bf8ea775d85ff18be3ed9b137d0b15801df35e35134f65a"
+    },
+    "examples/invoice.txt": {
+      "bytes": 346,
+      "sha256": "3c469e18114621592f1e2a7f51217b43e38379c529e772b101a75c330f645b5f"
+    },
+    "nf4_runtime.py": {
+      "bytes": 7449,
+      "sha256": "5e0aea20384738efce11af6e71f412b25e2a416445fac6a66b35fb262bf92fa7"
+    },
+    "predict.py": {
+      "bytes": 5026,
+      "sha256": "b6c0061fd8bebb28a80f822c414fa7ce2751609db1ada9f5cded680ecab16a2e"
+    }
+  }
+}

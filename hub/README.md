@@ -1,5 +1,9 @@
 # Prepare the private Foster-One package / Preparar el paquete privado de Foster-One
 
+The private Hugging Face repository contains both trained decision heads and their loader at revision `1f28be7efe9697707d856f32a9e059b1c0295251`. On 5 December 2026 the team downloaded all ten release files from that revision and matched each SHA-256 to the tested package. Judges need a Hugging Face account with access. [Private model and files](https://huggingface.co/winsortf/foster-one/tree/1f28be7efe9697707d856f32a9e059b1c0295251) · [Publication receipt](publication.json)
+
+El repositorio privado de Hugging Face contiene los dos adaptadores entrenados y su cargador en la revisión `1f28be7efe9697707d856f32a9e059b1c0295251`. El 5 de diciembre de 2026, el equipo descargó los diez archivos de esa revisión y comprobó que sus huellas SHA-256 coincidían con las del paquete probado. Para consultar el modelo, cada miembro del jurado necesita una cuenta de Hugging Face con acceso. [Modelo privado y archivos](https://huggingface.co/winsortf/foster-one/tree/1f28be7efe9697707d856f32a9e059b1c0295251) · [Registro de publicación](publication.json)
+
 The exporter builds a Hugging Face model-card directory from the two original adapters, the fixed base manifest and reviewed inference modules. It verifies both artifact hashes and refuses a changed or incomplete existing package. Choose an access-controlled output folder outside version control. The generated card lists commands for an offline CPU check and GPU inference. [Model card / Ficha del modelo](model-card.md)
 
 El exportador prepara una carpeta con la ficha del modelo, los dos adaptadores originales, el manifiesto de la base y los módulos de inferencia revisados. Comprueba las huellas de los adaptadores y detecta un paquete existente modificado o incompleto. Elige una carpeta privada fuera del control de versiones. La ficha incluye los comandos de comprobación en CPU y de inferencia en GPU.
