@@ -1,0 +1,26 @@
+{
+  "format": "foster-one-conditional-candidate-preparation-v1",
+  "scope": "Synthetic source verification for a conditional future 200-row competition writer. The QA supplied 208 fictional records and used a model substitute.",
+  "managed_cpu_environment": "Ubuntu x86_64",
+  "started_utc": "2026-12-05T10:58:30Z",
+  "finished_utc": "2026-12-05T11:00:36Z",
+  "tests": 11,
+  "passed": 11,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "organizer_rows": 0,
+  "real_model_forwards": 0,
+  "private_source_archive_sha256": "b0ff77dc3fb621217e20190fe1dc819e0fc8a35377fe3954b03bd2d99727e1e0",
+  "terminal_receipt_sha256": "f5660ff7e18f61a5e960d2e6ef8f546209038e9d64ec9e43c9f407728c1a1193",
+  "source_sha256": {
+    "candidate.py": "0de29309e8c1d00697f57ec75f4089bb5b3ed5010785a91274e1853486d79de1",
+    "test_candidate.py": "6611bd0eeff0f35557667d954047f63436e2a239dca828d26077ddae847c949b"
+  },
+  "required_before_real_use": [
+    "Personally authorized tournament execution after a passing frozen focused24 criterion and review of false approvals",
+    "Authenticated complete focused release covering 200 submission rows and eight controls, verified as-of lookup and extraction hashes from each historical checkpoint",
+    "Authenticated exact case input, source custody, template, and qualification digest and operator approval",
+    "208 genuine published-model forwards, an independent complete-row CPU audit and sole authorized submission operator"
+  ]
+}

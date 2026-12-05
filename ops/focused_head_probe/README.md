@@ -32,3 +32,5 @@ Ejecute el primer comando en el entorno Linux privado autorizado, con el modelo 
 El segundo comando genera un informe agregado en CPU. La extracción ponderada es de 53/80 en los ocho casos y de 1169/1560 en los 24. El criterio registrado para estos últimos exige recuperar al menos dos de las tres facturas pagaderas, mejorar el producto por un mínimo de 0,025 frente a retener todas y mantener una mejora de la exactitud equilibrada al excluir a cualquier proveedor. El informe conserva los errores de aprobación y de retención. El ejercicio estudia la puntuación del concurso. Una orden de pago real requiere una evaluación y una autorización independientes.
 
 La compilación en Ubuntu superó las 30 pruebas sintéticas. Un proceso separado en CPU preparó los 32 casos y comprobó sus datos registrales antes de generar las nuevas predicciones. [Comprobante de preparación](preparation-proof.json)
+
+[Run a qualified candidate / Ejecutar un candidato que cumpla el criterio](candidate-instructions.md)
