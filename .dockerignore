@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!ops/
+ops/**
+!ops/Dockerfile
+!ops/cloud_train.py
+!adaptation.py
+!train_adapter.py
+!corpus/
+corpus/**
+!corpus/__init__.py
+!corpus/eval.json
+!corpus/generate.py
+!corpus/test_generate.py

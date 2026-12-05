@@ -1,0 +1,53 @@
+services:
+  verify:
+    image: ${FOSTER_ONE_VERIFY_IMAGE:-foster-one-verify:dev}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: verify
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    deploy:
+      resources:
+        limits:
+          cpus: "1"
+          memory: 256M
+    restart: "no"
+    logging: &logging
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  worker:
+    profiles: [azure-gpu]
+    image: ${FOSTER_ONE_WORKER_IMAGE:-foster-one-worker:dev}
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: worker
+    environment:
+      STORAGE_ACCOUNT: ${STORAGE_ACCOUNT:-}
+      BLOB_CONTAINER: ${BLOB_CONTAINER:-}
+      AZURE_CLIENT_ID: ${AZURE_CLIENT_ID:-}
+      MODEL_PREFIX: ${MODEL_PREFIX:-}
+      FOSTER_TRAIN_RUN_ID: ${FOSTER_TRAIN_RUN_ID:-}
+      FOSTER_ROWS_BLOB: ${FOSTER_ROWS_BLOB:-}
+      FOSTER_ROWS_SHA256: ${FOSTER_ROWS_SHA256:-}
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    deploy:
+      resources:
+        limits:
+          cpus: "8"
+          memory: 56G
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: "no"
+    logging: *logging
