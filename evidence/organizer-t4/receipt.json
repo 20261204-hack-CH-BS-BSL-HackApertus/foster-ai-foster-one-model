@@ -1,0 +1,243 @@
+{
+  "finished_utc": "2026-12-05T01:57:31.326912+00:00",
+  "method": "frozen NF4 native text backbone; rank-one residual on pay/hold output-head margin",
+  "base_model": "swiss-ai/Apertus-v1.5-8B",
+  "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "quantization": "NF4-double",
+  "device": "Tesla T4",
+  "dtype": "float32",
+  "torch": "2.8.0+cu126",
+  "source": "private organizer printed fields and ledger evidence",
+  "training_source_sha256": "80d1456ed149fc69b88a242dccb880c809a57af9b0bfee37c39d6b0270a90ccc",
+  "train_rows": 64,
+  "issuers": {
+    "train": 48,
+    "eval": 14
+  },
+  "training_metrics": {
+    "token_count": 19568,
+    "forward_latency": {
+      "total_s": 88.89643215099954,
+      "median_s": 1.3759271650000073,
+      "p95_s": 1.5507177429999501
+    },
+    "language_counts": {
+      "en": 64
+    }
+  },
+  "optimization": {
+    "steps": 120,
+    "optimizer": "Adam",
+    "learning_rate": 0.05,
+    "direction_penalty": 0.25,
+    "bias_penalty": 0.005,
+    "train_binary_cross_entropy_before": 1.4027156829833984,
+    "train_binary_cross_entropy_after": 0.10230191051959991
+  },
+  "trainable_parameters": 4097,
+  "adapter_sha256": "4f0034171203ac9eee497b414473ac1ae2af77d9fb94eb4a50713474e918601f",
+  "adapter_bytes": 16524,
+  "exact_weights_after_reload": true,
+  "cohorts": {
+    "synthetic_controls": {
+      "base": {
+        "n": 16,
+        "correct": 9,
+        "accuracy": 0.5625,
+        "by_class": {
+          "hold": {
+            "count": 8,
+            "correct": 1,
+            "recall": 0.125
+          },
+          "pay": {
+            "count": 8,
+            "correct": 8,
+            "recall": 1.0
+          }
+        },
+        "balanced_accuracy": 0.5625,
+        "binary_cross_entropy": 9.995203018188477
+      },
+      "foster_one": {
+        "n": 16,
+        "correct": 8,
+        "accuracy": 0.5,
+        "by_class": {
+          "hold": {
+            "count": 8,
+            "correct": 0,
+            "recall": 0.0
+          },
+          "pay": {
+            "count": 8,
+            "correct": 8,
+            "recall": 1.0
+          }
+        },
+        "balanced_accuracy": 0.5,
+        "binary_cross_entropy": 10.042142868041992
+      },
+      "token_count": 2957,
+      "forward_latency": {
+        "total_s": 15.58912463200113,
+        "median_s": 0.9456377130002238,
+        "p95_s": 1.039967532999981
+      },
+      "language_counts": {
+        "de": 4,
+        "it": 4,
+        "en": 4,
+        "fr": 4
+      },
+      "outcomes": [
+        {
+          "id": "1033ce648f2747ce",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "304efc532bf39f11",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "3c469e1811462159",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "69eaf4b54c6c88d3",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "69fb8720b62085cd",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "834c8ad9c3227961",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "9f3c8172d869120f",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "a5bf3aa123b63cd6",
+          "expected": "hold",
+          "base": "hold",
+          "foster_one": "pay"
+        },
+        {
+          "id": "c9dc2904cf26501a",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "d6f04d092cb07d83",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "dd2b1f21cb3ead7d",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "ebcee9c1d4d23e98",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "f62d26f2a57e6066",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "f7739a25f55e3d96",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "f7dc0bd1b95ed923",
+          "expected": "pay",
+          "base": "pay",
+          "foster_one": "pay"
+        },
+        {
+          "id": "fb82f648fddafdcc",
+          "expected": "hold",
+          "base": "pay",
+          "foster_one": "pay"
+        }
+      ]
+    },
+    "organizer_structured_holdout": {
+      "base": {
+        "n": 32,
+        "correct": 18,
+        "accuracy": 0.5625,
+        "by_class": {
+          "hold": {
+            "count": 16,
+            "correct": 2,
+            "recall": 0.125
+          },
+          "pay": {
+            "count": 16,
+            "correct": 16,
+            "recall": 1.0
+          }
+        },
+        "balanced_accuracy": 0.5625,
+        "binary_cross_entropy": 1.962783694267273
+      },
+      "foster_one": {
+        "n": 32,
+        "correct": 17,
+        "accuracy": 0.53125,
+        "by_class": {
+          "hold": {
+            "count": 16,
+            "correct": 7,
+            "recall": 0.4375
+          },
+          "pay": {
+            "count": 16,
+            "correct": 10,
+            "recall": 0.625
+          }
+        },
+        "balanced_accuracy": 0.53125,
+        "binary_cross_entropy": 1.042893648147583
+      },
+      "token_count": 9646,
+      "forward_latency": {
+        "total_s": 46.968782437999835,
+        "median_s": 1.4662448085000506,
+        "p95_s": 1.4910562969998864
+      },
+      "language_counts": {
+        "en": 32
+      }
+    }
+  },
+  "peak_device_allocated_bytes": 11481497088
+}

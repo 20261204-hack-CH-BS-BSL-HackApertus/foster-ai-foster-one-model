@@ -1,0 +1,89 @@
+{
+  "format": "foster-one-azure-release-v1",
+  "model": "swiss-ai/Apertus-v1.5-8B",
+  "revision": "1519de0ae7f3d114879291810a58259966f64c99",
+  "checkpoint_manifest_sha256": "267c7c5bc55ea0b30c6f2148bf0a8c172143524ee112d8cec6fa9ebbb59705e4",
+  "run": "8efab428-f910-48c2-8da7-f5292f04a355",
+  "job_execution": "job-apertus-selfhost-w87o520",
+  "azure": {
+    "end": "2026-12-05T01:58:43+00:00",
+    "start": "2026-12-05T01:51:53+00:00",
+    "state": "Succeeded"
+  },
+  "device": "Tesla T4",
+  "image": "acrapertus8e27a79552.azurecr.io/workbench/foster-one@sha256:c91ea5b16f515aa2c737982c4b348c15447d4b627bdda32ead905aca9cefbda9",
+  "build": {
+    "registry_build": "dt4j",
+    "parent_image": "acrapertus8e27a79552.azurecr.io/workbench/foster-loopback@sha256:ee172b19ab37bb3dbed6a4ce09558ad555b62d3a4deaa317e52295d164506349",
+    "sources_sha256": {
+      "ops/cloud_train.py": "745ba4efcf26e0d4fe8ef1dc974bea1c0c9a713245c0ca41d961cf51bb5dee4e",
+      "ops/Dockerfile": "c3704bee2f2b7e0f817cb6e209ff1e0ac93faa26aa8f72cc0fb76f3ce10a97b9",
+      "train_adapter.py": "15e8275a703a4eef9dc88a17ca7e3ff56ca5868e48b87099ae076e732525f1a4",
+      "adaptation.py": "abb082801e8767f8f156e0bea09fdd45fbc6de1676a8bc0b66e77b67822fbc08",
+      "corpus/__init__.py": "6914440fdda020fb4b17465ffa31d08477c6d09df49bb17444a4fee69a72d94a",
+      "corpus/generate.py": "d247f57ff0fe423f541d164089cd4596a7c5f7bb4d4a62121467812134a5a2e8",
+      "corpus/test_generate.py": "dd33e47c99817c07f67c3a040eba264471af451e323a88c6612a117772bd80ff"
+    },
+    "corpus_unit_tests": {
+      "run": "dt3t",
+      "passed": 2
+    },
+    "adapter_unit_tests": {
+      "end": "2026-12-05T01:55:14.478832+00:00",
+      "outputs": [
+        null
+      ],
+      "run": "dt5y",
+      "start": "2026-12-05T01:53:15.038661+00:00",
+      "status": "Succeeded",
+      "base": "sha256:c91ea5b16f515aa2c737982c4b348c15447d4b627bdda32ead905aca9cefbda9",
+      "result": "Ran 3 tests in 0.727s",
+      "passed": [
+        "test_hold_on_tie_and_class_order",
+        "test_recovers_separable_shift_after_weight_round_trip",
+        "test_rejects_malformed_rows_and_reused_issuers"
+      ],
+      "test_sha256": "9f5657c371a8c8e7b04f215673cc253ca07fce98635da6e4595290458dc405bb"
+    }
+  },
+  "snapshot_seconds": 54.597,
+  "worker_seconds": 247.342,
+  "execution_sha256": "517c699cb3509cdeb33efefa741bb45b5e933d566a20ff2444c4044bc80d8baf",
+  "training_split": {
+    "sha256": "80d1456ed149fc69b88a242dccb880c809a57af9b0bfee37c39d6b0270a90ccc",
+    "bytes": 87154,
+    "train_rows": 64,
+    "eval_rows": 32,
+    "source_etag": "\"0x8DF52718448DF8C\"",
+    "issuer_grouping": "Connected components of normalized printed names, tax identifiers and uniquely resolved registry vendors. Sources with no identity evidence share an unknown group.",
+    "issuer_overlap": 0,
+    "printed_name_overlap": 0,
+    "printed_uid_overlap": 0,
+    "temporary_blob_present_after_cleanup": false
+  },
+  "files": {
+    "adapter.safetensors": {
+      "bytes": 16524,
+      "sha256": "4f0034171203ac9eee497b414473ac1ae2af77d9fb94eb4a50713474e918601f"
+    },
+    "adapter.json": {
+      "bytes": 431,
+      "sha256": "d89f89278fda3ac31eaf2433973ce38a55cd1fac476508a33cc1fb4b809f6612"
+    },
+    "receipt.json": {
+      "bytes": 5979,
+      "sha256": "2a2b073e01b6705553bd5790045b0c88f557b5acc45a356733c1027bf45ece85"
+    }
+  },
+  "interpretation": "Structured invoice pay/hold decisions on 32 organizer cases from held-out suppliers. The fitted adapter caught five more holds and six fewer payments, reducing the number of correct decisions by one. The independent 16-case synthetic test also lost one correct decision. PDF extraction and official competition scoring are separate evaluations.",
+  "restore_check": {
+    "operator": "ops/restore_adapter.py",
+    "operator_sha256": "1e7d2f997c87d466c1f10ff3755dc9dfb8bbe21e3b1c3d4f045d874038f7c82a",
+    "verified_utc": "2026-12-05T02:01:19.277437+00:00",
+    "checks": [
+      "Downloaded fresh adapter metadata and weights from the private artifact prefix matching their published SHA-256 digests.",
+      "Repeated restore verified the existing files without replacement.",
+      "An independent copy with one bit changed in the weights failed verification."
+    ]
+  }
+}
