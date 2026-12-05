@@ -1,0 +1,32 @@
+{
+  "format": "foster-one-conditional-image-evidence-v1",
+  "provider": "Azure Container Registry",
+  "run_id": "dtnw",
+  "platform": "Ubuntu Linux amd64",
+  "started_utc": "2026-12-05T12:42:38.267890Z",
+  "finished_utc": "2026-12-05T12:44:50.957461Z",
+  "status": "succeeded",
+  "image_digest": "sha256:73e1d9c9f5d5117c60eb11955669f3c827798bc591c91132ad316f7342a42d3e",
+  "base_image_digest": "sha256:2d37a1d84faea22d803869a8e6b89967238ca1ba1053705915acc3a9c302b919",
+  "build_context": {
+    "files": 5,
+    "bytes": 17920,
+    "sha256": "d332131d3f80c653d4a655f7988b664d56dbea0f3638c478b34948745c2ac917"
+  },
+  "release_sources": {
+    "/opt/head/candidate.py": "0de29309e8c1d00697f57ec75f4089bb5b3ed5010785a91274e1853486d79de1",
+    "/opt/head/transport_208.py": "36c0c3570c61ba726f684cedb7247e1f96bc51627d8da517895b05b37dc65891"
+  },
+  "fixture_checks": {
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "verified_cpython_audit_probes": 9,
+    "unexpected_audit_denials": 0,
+    "hidden_forecasts_in_build_evidence": 0
+  },
+  "registry_tag_readback_matches_image_digest": true,
+  "build_terminal_receipt_sha256": "ddb0a474be0c8dd6c70da117a99d91ed1877f691765c30386712720b0d0c603a",
+  "registry_readback_receipt_sha256": "c73adf7e5c15d998d6421dfe7e217747d3dcfcf139e4bb9a5cdd5963f6661764"
+}
