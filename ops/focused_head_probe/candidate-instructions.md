@@ -1,5 +1,7 @@
 # Use the conditional competition writer
 
+On December 5, 2026, the dispatcher closed the proposed competition run at approximately 13:13 UTC. The 197 original cases and 11 replacements had passed separate verification. The dispatcher was still waiting for the combined source grant, full case records and audited primary package. The selected 720-second limit required an initial claim by 13:18 UTC before model loading. The competition deadline was set for 13:30 UTC. This method produced zero competition predictions, CSVs or submissions. [Historical 32-case results](results.md) · [Competition run record](competition-run-status.json)
+
 An authorized operator can run `candidate.py` on the private Linux T4 sandbox after the fixed 24-invoice qualification passes and the competition owner grants a separate execution. An independent custodian checks all 208 focused checkpoint bytes against the accepted focused release and supplies the ordered custody map with a trusted SHA-256. The map binds each source record, extraction and ledger flags to the official 200-row CSV and eight controls. The operator authenticates the input, qualification, custody and owner authorization hashes through an independent channel before invoking the program.
 
 ```sh
@@ -20,6 +22,8 @@ On December 5, 2026, Azure Container Registry built the private candidate image 
 The release adds the private managed entry point at `/opt/head/transport_208.py` and the repository's candidate writer at `/opt/head/candidate.py`. Its pinned base supplies the historical native loader and private source bridge. An authorized operator with the image already pulled into the team sandbox can inspect the two added files using the commands below. Set `IMAGE_REPOSITORY` to the team's authorized repository and `NEW_PRIVATE_DIR` to a new directory inside the approved private workspace. Keep the managed entry point within that workspace. [Separate 32-case native T4 results](results.md)
 
 ## Uso en español
+
+El 5 de diciembre de 2026, la persona responsable cerró el intento de ejecución hacia las 13:13 UTC. Los 197 casos originales y los 11 de sustitución habían superado sus respectivas verificaciones. Faltaban la autorización conjunta de origen, los registros completos y el paquete principal auditado. El límite de 720 segundos exigía registrar el inicio antes de cargar el modelo, a más tardar a las 13:18 UTC. El plazo del concurso estaba fijado para las 13:30 UTC. Este método produjo cero predicciones de concurso, archivos CSV y envíos. [Resultados del estudio de 32 casos](results.md) · [Registro de ejecución](competition-run-status.json)
 
 Antes de ejecutar el comando, el operador comprueba que se cumplió el criterio registrado para las 24 facturas, revisa las aprobaciones erróneas y obtiene la autorización expresa de quien dirige la participación. Un custodio verifica los 208 registros originales del método de extracción, sus campos impresos y las comprobaciones del registro. El comando necesita las huellas autenticadas de la entrada, del resultado de evaluación, de la custodia y de la autorización.
 

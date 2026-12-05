@@ -1,0 +1,31 @@
+{
+  "scope": "Proposed trained Foster-One competition forecast on 200 test invoices and eight separate controls",
+  "date": "2026-12-05",
+  "state": "stood_down_before_dispatch",
+  "historical_qualification": {
+    "registered_criterion_passed_on_24": true,
+    "score_sha256": "774827f142af8bb01c7baeefae5751402224ebdb5bfea33b620392fddf67db0d",
+    "native_forwards_in_separate_historical_study": 32
+  },
+  "condition_at_operating_decision": {
+    "decision_utc_approximate": "13:13",
+    "verified_primary_cases": 197,
+    "verified_replacement_cases": 11,
+    "verified_full_source_owner_grant_and_208_case_graph_received": false,
+    "primary_package_and_bound_execution_body_received": false,
+    "selected_native_runtime_ceiling_seconds": 720,
+    "latest_first_claim_utc_under_selected_budget": "13:18:00",
+    "competition_close_utc": "13:30:00"
+  },
+  "actual_run": {
+    "production_staging_intents": 0,
+    "native_run_intents": 0,
+    "gpu_start_requests": 0,
+    "native_forwards": 0,
+    "candidate_csvs": 0,
+    "submissions": 0,
+    "official_competition_score": null
+  },
+  "terminal_receipt_sha256": "24cf021c93324f7e975962a10b06bee76a2bb7dfe0df8a3f681950026d3ff4ea",
+  "timing_clarification_sha256": "de9daa3e12aad58a04a4baf71fd961502232d5618ad79bd8b30e73b29da16718"
+}
