@@ -2,6 +2,8 @@
 
 ## English
 
+The completed T4 comparison recovered two of three payables on the 24-supplier cohort, with one false approval and one false hold. [Measured results and paired comparisons](results.md)
+
 This diagnostic compares the frozen Apertus token decision with the released Foster-One residual and with holding every invoice. It covers the eight previously inspected corrected training invoices and the 24 previously scored supplier cases. The native worker reads the focused extraction and its six as-of ledger flags. Each distinct prompt yields both model decisions from a single forward pass. The two cohorts have separate reported outcomes. The fixed design and source fingerprints are in [registration.json](registration.json).
 
 Run these commands inside the approved private Linux sandbox. The historical paired-comparison runtime must expose the pinned `adaptation` and `model` modules and the T4 NF4-double FP32 profile. Use the verified projection of the two accepted evidence packets, the original model snapshot, and the two released adapter files. The private input contains the exact printed fields and six ledger flags for each opaque case hash. The GPU process requires no reference file.
@@ -28,6 +30,8 @@ All three arms use weighted extraction of 53/80 on the eight and 1169/1560 on th
 Two historical cloud modules contain private storage coordinates. An authorized operator can verify or restore their exact bytes from an approved local source directory using `python3 -B restore_cloud_source.py --source "$AUTHORIZED_SOURCE" --output "$NEW_DIRECTORY"`. The working directory must contain both paths. The tool also accepts an already available local container image and socket through `--image` and `--socket`. It verifies the measured immutable image digest and both source file hashes. See `--help` for verify-only operation and the local image command. A managed Ubuntu run verified 22,334 bytes from both measured image sources and restored them to a writable private directory. The run checked their SHA-256 digests, sizes and file permissions.
 
 ## Español
+
+En las 24 facturas de 24 proveedores, la prueba en T4 identificó dos de las tres facturas pagaderas, con una aprobación indebida y una retención indebida. [Resultados y comparaciones emparejadas](results.md)
 
 Esta prueba compara la decisión del modelo Apertus congelado, el adaptador Foster-One publicado y la decisión de retener todas las facturas. Los ocho controles corregidos y las 24 facturas de proveedores ya se habían examinado. La prueba conserva por separado los resultados de ambos grupos. Para cada texto de entrada distinto, una pasada del modelo calcula la decisión base y la del adaptador a partir de los mismos campos impresos y seis comprobaciones del registro en la fecha de la factura. [Diseño y huellas de los archivos](registration.json)
 
