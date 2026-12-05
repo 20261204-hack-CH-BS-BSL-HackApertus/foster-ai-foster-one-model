@@ -14,3 +14,5 @@ python3 hub/export.py --h200 "$H200_ADAPTER" --t4 "$T4_ADAPTER" \
 cd "$OUTPUT"
 sha256sum -c SHA256SUMS
 ```
+
+The private Azure build passed five loader tests. The CPU job then exercised both original adapters. La compilación privada en Azure superó cinco pruebas del cargador. A continuación, la tarea en CPU comprobó ambos adaptadores originales. [Verification results / Resultados de la verificación](verification.json)

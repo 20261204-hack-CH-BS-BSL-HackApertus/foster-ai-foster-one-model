@@ -1,0 +1,57 @@
+{
+  "package_source_commit": "7d9818a4fd9d152869b437f2b577132138341bc60592f7ca5b395e6b6e7a6b23",
+  "package": {
+    "files_including_checksum_manifest": 10,
+    "bytes": 69436,
+    "checksum_manifest_sha256": "e1ae6a0545296eb404d61edbea65884f40cc8bb7c9659c41dd8b6b85744bd5f6"
+  },
+  "loader_tests": {
+    "build": "dta9",
+    "image_digest": "sha256:594e67bf892cee2e714bf0a4fbdece87fdbc54fc707dd0921218d3f2e6e24f7c",
+    "status": "Succeeded",
+    "passed": 5,
+    "test_source": "test_predict.py",
+    "native_apertus_class_imported": true
+  },
+  "real_adapter_cpu_smoke": {
+    "execution": "job-apertus-sandbox-4n4syrv",
+    "build": "dtam",
+    "image_digest": "sha256:a298e1c6bb6653467020bb843ab5f791a0839e2495e644f4f16fa11081de8f0a",
+    "started_utc": "2026-12-05T05:24:08Z",
+    "finished_utc": "2026-12-05T05:25:42Z",
+    "exit_code": 0,
+    "worker_restarts": 0,
+    "input": "Deterministic synthetic hidden vector derived from the authored byte string in predict.py",
+    "base_margin": 0.25,
+    "absolute_tolerance": 5e-05,
+    "results": {
+      "h200-bf16": {
+        "artifact": "adapters/h200-bf16.safetensors",
+        "sha256": "c3d48861265a833e2b58aedcbeec9fd41295692b95cee5560f45de9d2292c64f",
+        "observed_margin": -10.417524337768555,
+        "float64_reference_margin": -10.417525559246045
+      },
+      "t4-nf4": {
+        "artifact": "adapters/t4-nf4.safetensors",
+        "sha256": "4f0034171203ac9eee497b414473ac1ae2af77d9fb94eb4a50713474e918601f",
+        "observed_margin": 9.258964538574219,
+        "float64_reference_margin": 9.258963803471929
+      }
+    },
+    "installed_packages": {
+      "torch": "2.8.0+cu126",
+      "transformers": "5.24.0",
+      "bitsandbytes": "0.48.2",
+      "safetensors": "0.8.0",
+      "accelerate": "1.10.1"
+    }
+  },
+  "training_run_evidence": {
+    "h200_bf16": "../brev/evidence.json",
+    "t4_nf4": "../evidence/organizer-t4/release.json"
+  },
+  "scope": {
+    "en": "The new CPU run exercised the two original heads. The full-base GPU results in the model card come from the earlier training and evaluation runs.",
+    "es": "La nueva ejecución en CPU probó los dos cabezales originales. Los resultados con el modelo base completo en GPU que figuran en la ficha proceden de los entrenamientos y evaluaciones anteriores."
+  }
+}
